@@ -1,12 +1,6 @@
 name: Build naming curation backlog
 
 on:
-  pull_request:
-    paths:
-      - 'scripts/build/build-naming-curation-backlog.mjs'
-      - 'data/hanja/semantics/meaning-senses.csv'
-      - 'data/hanja/semantics/naming-meaning-curated.csv'
-      - '.github/workflows/curation-backlog.yml'
   workflow_dispatch:
 
 jobs:
